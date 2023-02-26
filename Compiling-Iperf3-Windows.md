@@ -2,8 +2,8 @@ Install Cygwin x64
 Dev, wget, git
 
 
-``wget https://raw.githubusercontent.com/transcode-open/apt-cyg/master/apt-cyg  ``
-``install apt-cyg /bin  ``
+``wget https://raw.githubusercontent.com/transcode-open/apt-cyg/master/apt-cyg``  
+``install apt-cyg /bin``  
 
 apt-cyg install git nano make cmake extra-cmake-modules automake autoconf gcc-core gcc-g++ gdb binutils cygwin-devel w32api-headers w32api-runtime  libguile3.0_1 libisl23 libmpc3 libgc1  
 
